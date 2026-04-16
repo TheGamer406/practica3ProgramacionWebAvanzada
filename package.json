@@ -1,0 +1,20 @@
+{
+  "name": "practica3",
+  "version": "1.0.0",
+  "description": "Practica 3 Programacion web avanzada",
+  "homepage": "https://github.com/TheGamer406/practica3ProgramacionWebAvanzada#readme",
+  "bugs": {
+    "url": "https://github.com/TheGamer406/practica3ProgramacionWebAvanzada/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/TheGamer406/practica3ProgramacionWebAvanzada.git"
+  },
+  "license": "ISC",
+  "author": "Jose Murillo",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  }
+}
